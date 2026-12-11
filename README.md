@@ -1,6 +1,6 @@
 # Hi, I'm Vahid 👋
 
-**Full-Stack Developer — frontend-focused**
+**Full-Stack Developer**
 
 I build products end to end: React, Next.js and TypeScript on the front,
 Python and Django on the back. I've shipped frontend at scale — a SaaS
